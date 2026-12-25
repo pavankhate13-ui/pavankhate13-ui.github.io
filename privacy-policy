@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ChannelNest | PVKode Works</title>
+  <meta name="description" content="Official Privacy Policy for ChannelNest Android application published by PVKode Works." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --bg-nav: rgba(255, 255, 255, 0.88);
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --accent: #E50914;
+      --accent-hover: #b91c1c;
+      --accent-soft: #fef2f2;
+      --border: #e2e8f0;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 4px 10px -6px rgba(15, 23, 42, 0.04);
+      --radius-lg: 16px;
+      --radius-md: 10px;
+      --radius-sm: 6px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-page: #0b1120;
+        --bg-card: #111827;
+        --bg-subtle: #1e293b;
+        --bg-nav: rgba(17, 24, 39, 0.88);
+        --text-primary: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --accent: #f87171;
+        --accent-hover: #fca5a5;
+        --accent-soft: rgba(229, 9, 20, 0.14);
+        --border: #1e293b;
+        --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+        --shadow-md: 0 12px 28px -6px rgba(0, 0, 0, 0.45);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 5rem;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-secondary);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky Top Navigation */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-nav);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 1.05rem;
+      white-space: nowrap;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      display: inline-block;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.25rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding-bottom: 2px;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Main Layout Grid */
+    .layout-wrapper {
+      max-width: 1120px;
+      margin: 2rem auto 4rem;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    /* Desktop Sticky Sidebar TOC */
+    .toc-sidebar {
+      position: sticky;
+      top: 4.75rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toc-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .toc-list a {
+      display: block;
+      padding: 0.4rem 0.65rem;
+      border-radius: var(--radius-sm);
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .toc-list a:hover {
+      background-color: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* Document Container */
+    .policy-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2.75rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .policy-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.3rem 0.8rem;
+      border-radius: 9999px;
+      margin-bottom: 0.9rem;
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      font-size: 2.15rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.25;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.02em;
+    }
+
+    .meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .meta-grid span strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Summary Highlight Box */
+    .callout {
+      background: var(--bg-subtle);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.35rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .callout-title {
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.3rem;
+      font-size: 0.98rem;
+    }
+
+    .callout p {
+      margin-bottom: 0;
+      font-size: 0.95rem;
+    }
+
+    /* Sections & Typography */
+    section {
+      margin-bottom: 2.25rem;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+      letter-spacing: -0.01em;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin: 1.15rem 0 0.45rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      margin: 0.5rem 0 1.15rem 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.55rem;
+    }
+
+    li strong {
+      color: var(--text-primary);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      padding: 0.15rem 0.45rem;
+      border-radius: 5px;
+      font-size: 0.875em;
+      border: 1px solid var(--border);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    /* Permission Cards */
+    .perm-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+      margin: 1rem 0 1.25rem;
+    }
+
+    .perm-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.15rem;
+    }
+
+    .perm-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.35rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .perm-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg-card);
+      padding: 0.15rem 0.55rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border);
+    }
+
+    .perm-item p {
+      margin: 0;
+      font-size: 0.94rem;
+    }
+
+    /* Contact Box */
+    .contact-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      margin-top: 0.75rem;
+    }
+
+    .contact-card p {
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Footer */
+    footer {
+      max-width: 1120px;
+      margin: 0 auto 2.5rem;
+      padding: 1.5rem 1.25rem 0;
+      text-align: center;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 900px) {
+      .layout-wrapper {
+        grid-template-columns: 1fr;
+      }
+
+      .toc-sidebar {
+        display: none;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .policy-card {
+        padding: 1.5rem 1.25rem;
+        border-radius: 12px;
+      }
+
+      h1 {
+        font-size: 1.65rem;
+      }
+
+      h2 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Sticky Navigation -->
+  <nav class="sticky-nav" aria-label="Primary Navigation">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>ChannelNest</span>
+      </a>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#permissions">Permissions</a>
+        <a href="#third-party">Third-Party SDKs</a>
+        <a href="#youtube-disclaimer">YouTube Disclaimer</a>
+        <a href="#retention">Backup &amp; Deletion</a>
+        <a href="#rights">User Rights</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top" class="layout-wrapper">
+    <!-- Sticky Sidebar Table of Contents (Desktop) -->
+    <aside class="toc-sidebar" aria-label="Table of Contents">
+      <div class="toc-title">On This Page</div>
+      <ul class="toc-list">
+        <li><a href="#overview">1. Overview &amp; Architecture</a></li>
+        <li><a href="#local-storage">2. Local Data Storage</a></li>
+        <li><a href="#permissions">3. Android Permissions</a></li>
+        <li><a href="#third-party">4. Third-Party Services &amp; SDKs</a></li>
+        <li><a href="#youtube-disclaimer">5. YouTube &amp; Google Disclaimer</a></li>
+        <li><a href="#retention">6. Retention, Backup &amp; Deletion</a></li>
+        <li><a href="#children">7. Children's Privacy</a></li>
+        <li><a href="#rights">8. User Rights (GDPR &amp; CCPA)</a></li>
+        <li><a href="#changes">9. Policy Updates</a></li>
+        <li><a href="#contact">10. Contact Us</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Legal Document -->
+    <article class="policy-card">
+      <header class="policy-header">
+        <span class="badge">Google Play Official Policy</span>
+        <h1>Privacy Policy for ChannelNest</h1>
+        <div class="meta-grid">
+          <span><strong>Publisher:</strong> PVKode Works</span>
+          <span><strong>Platform:</strong> Android (Google Play)</span>
+          <span><strong>Version:</strong> 2.0</span>
+          <span><strong>Effective Date:</strong> November 30, 2026</span>
+        </div>
+      </header>
+
+      <div class="callout" role="note">
+        <div class="callout-title">Privacy-First Commitment</div>
+        <p>
+          <strong>ChannelNest</strong> is a personal YouTube channel, playlist, and video link organizer built on a strict local-first architecture. PVKode Works does not require user registration, does not operate backend user databases, and does not collect or sell your personal browsing history or saved collections.
+        </p>
+      </div>
+
+      <section id="overview">
+        <h2>1. Overview &amp; Privacy-First Architecture</h2>
+        <p>
+          PVKode Works ("we," "our," or "us") develops and publishes the <strong>ChannelNest</strong> mobile application ("App") for Android. This Privacy Policy explains how data is handled, stored, and protected when you use ChannelNest.
+        </p>
+        <p>
+          ChannelNest is engineered with zero external user accounts and zero remote server tracking. All saved links, custom playlists, categories, tags, and app preferences remain <strong>100% locally on your physical Android device</strong>.
+        </p>
+      </section>
+
+      <section id="local-storage">
+        <h2>2. Information Stored Locally on Your Device</h2>
+        <p>
+          To provide fast, offline-capable organization, ChannelNest stores your app data strictly in local device storage using <strong>Android Room Database</strong> and <strong>Jetpack DataStore</strong>:
+        </p>
+        <ul>
+          <li><strong>Saved Media Shortcuts:</strong> YouTube channel URLs, playlist links, standard video links, and Shorts URLs that you explicitly add or share to the app.</li>
+          <li><strong>Organization Metadata:</strong> Custom category names, folder structures, tags, emojis, and sort orders.</li>
+          <li><strong>Personal Activity Markers:</strong> Favorite flags, watched/unwatched status indicators, and last-opened timestamps.</li>
+          <li><strong>Application Preferences:</strong> Theme mode (Light/Dark), notification preferences, quiet hours, and local entitlement status for the "Remove Ads" upgrade.</li>
+        </ul>
+      </section>
+
+      <section id="permissions">
+        <h2>3. Android Permissions Used</h2>
+        <p>
+          ChannelNest follows the principle of least privilege and requests only the permissions strictly necessary to deliver its core features:
+        </p>
+
+        <div class="perm-grid">
+          <div class="perm-item">
+            <div class="perm-header">
+              <code>android.permission.INTERNET</code>
+              <span class="perm-tag">Required for Core Features</span>
+            </div>
+            <p>
+              Used to load YouTube web content inside the app, fetch public RSS feed updates for saved channels, retrieve public video thumbnails, and load banner advertisements.
+            </p>
+          </div>
+
+          <div class="perm-item">
+            <div class="perm-header">
+              <code>android.permission.ACCESS_NETWORK_STATE</code>
+              <span class="perm-tag">Network Check</span>
+            </div>
+            <p>
+              Used to check whether your device has an active Wi-Fi or mobile data connection before initiating network requests, preventing unnecessary background errors and battery drain.
+            </p>
+          </div>
+
+          <div class="perm-item">
+            <div class="perm-header">
+              <code>android.permission.POST_NOTIFICATIONS</code>
+              <span class="perm-tag">Optional (Android 13+)</span>
+            </div>
+            <p>
+              Used exclusively to deliver optional background alerts when your saved channels publish new public content. You can grant, revoke, or customize this permission at any time.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="third-party">
+        <h2>4. Third-Party Services &amp; SDKs</h2>
+        <p>
+          While PVKode Works does not collect personal data on its own servers, ChannelNest integrates trusted Google Play and Android libraries that operate under their respective privacy terms:
+        </p>
+        <ul>
+          <li>
+            <strong>Google Mobile Ads (AdMob):</strong> ChannelNest displays banner advertisements to support ongoing development. Google AdMob may collect and process device identifiers (such as the Android Advertising ID), IP address, and ad interaction metrics in accordance with <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google's Advertising Privacy Policy</a>. Users may permanently disable all ads by purchasing the optional "Remove Ads" upgrade.
+          </li>
+          <li>
+            <strong>Google Play In-App Billing:</strong> Handles the optional one-time "Remove Ads" in-app purchase securely through Google Play. All payment processing and billing credentials are managed exclusively by Google; PVKode Works never receives or stores your payment card or financial details.
+          </li>
+          <li>
+            <strong>Coil Image Loading Library:</strong> Used to load and cache public video and channel thumbnails locally on your device's internal cache storage to minimize mobile data usage and improve scrolling performance.
+          </li>
+        </ul>
+      </section>
+
+      <section id="youtube-disclaimer">
+        <h2>5. YouTube &amp; Google Disclaimer</h2>
+        <p>
+          <strong>ChannelNest is an independent third-party utility developed by PVKode Works and is not affiliated with, endorsed by, sponsored by, or officially connected with YouTube, Google LLC, or Alphabet Inc.</strong> All trademarks, logos, and brand names belong to their respective owners.
+        </p>
+        <p>
+          When you open a saved channel, playlist, or video link through ChannelNest, your interaction with YouTube web pages or embedded players is governed directly by the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+        </p>
+      </section>
+
+      <section id="retention">
+        <h2>6. Data Retention, Backup, and Deletion</h2>
+        <p>
+          Because all user data is stored locally on your Android device, you maintain full custody and control over your information:
+        </p>
+        <ul>
+          <li><strong>Individual Item Deletion:</strong> You can edit or delete any saved link, category, or tag directly inside ChannelNest at any time.</li>
+          <li><strong>Portable JSON Backups:</strong> You can export or import your saved collections as a local JSON backup file using the standard <strong>Android Storage Access Framework (SAF)</strong>. Backup files are saved only to the device folder or cloud provider you explicitly choose.</li>
+          <li><strong>Complete Data Erasure:</strong> Clearing app storage via Android System Settings or uninstalling ChannelNest immediately and permanently deletes all locally stored database records, preferences, and cached thumbnails.</li>
+        </ul>
+      </section>
+
+      <section id="children">
+        <h2>7. Children's Privacy</h2>
+        <p>
+          ChannelNest is a general-audience organization utility and is not directed toward children under the age of 13. PVKode Works does not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and believe your child has provided personal data through a third-party service integrated into the App, please contact us so we can assist promptly.
+        </p>
+      </section>
+
+      <section id="rights">
+        <h2>8. User Rights (GDPR &amp; CCPA Readiness)</h2>
+        <p>
+          Depending on your region (including the European Economic Area under GDPR and California under CCPA/CPRA), you have specific rights regarding personal data:
+        </p>
+        <ul>
+          <li><strong>Right to Access &amp; Data Portability:</strong> Because your data resides on your device, you can inspect all saved items directly in the App and export them in a machine-readable JSON format at any time.</li>
+          <li><strong>Right to Erasure ("Right to be Forgotten"):</strong> You can permanently wipe all local data instantaneously by clearing app storage or uninstalling the App.</li>
+          <li><strong>Right to Opt Out of Personalized Ads &amp; Notifications:</strong> You may opt out of personalized advertising through your Android device settings (<em>Settings &gt; Google &gt; Ads</em>), disable ads permanently via the in-app purchase, and toggle background notifications on or off within the App or Android system settings.</li>
+          <li><strong>No Sale of Personal Information:</strong> PVKode Works does not sell, rent, or trade user data to third parties.</li>
+        </ul>
+      </section>
+
+      <section id="changes">
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy periodically to reflect new features, legal requirements, or Google Play policy updates. Any revisions will be posted on this page with an updated <strong>Version</strong> number and <strong>Effective Date</strong>. Continued use of ChannelNest after updates constitutes acceptance of the revised policy.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>10. Contact Us</h2>
+        <p>
+          If you have any questions, privacy inquiries, or support requests regarding ChannelNest or this Privacy Policy, please reach out to us:
+        </p>
+        <div class="contact-card">
+          <p><strong>Developer / Publisher:</strong> PVKode Works</p>
+          <p><strong>Application:</strong> ChannelNest (Android)</p>
+          <p><strong>Support &amp; Privacy Email:</strong> <a href="mailto:pvkodeworks.contact@gmail.com">pvkodeworks.contact@gmail.com</a></p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 PVKode Works. All rights reserved. &bull; Privacy Policy for <strong>ChannelNest</strong> (v2.0)</p>
+  </footer>
+
+</body>
+</html>
